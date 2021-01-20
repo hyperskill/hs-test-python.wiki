@@ -16,7 +16,7 @@ This method of testing revealed serious weaknesses and limitations for testing c
 One test case is a single run of the user program. Before creating an object of the `TestCase` class, it is necessary to import it.
 
 ```python
-from hstest.test_case import TestCase
+from hstest import TestCase
 ```
 
 To parameterize a test case, uses named arguments.
