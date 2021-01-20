@@ -10,15 +10,17 @@ It is required to use for Hyperskill projects. The main features are:
 * multiple types of tests in a simple unified way (without stdin, with stdin, files, Django, Flask, Matplotlib)
 * generating learner-friendly feedback (filtering stack-traces, hints)
 
+Make sure to read [guidelines for writing tests](https://github.com/hyperskill/hs-test-python/wiki/Guidelines-for-writing-tests).
+
 This document is divided into the following sections:
 
 0. **[Home](https://github.com/hyperskill/hs-test-python/wiki)**
-0. https://github.com/hyperskill/hs-test-python/wiki/About
-0. https://github.com/hyperskill/hs-test-python/wiki/Initial-setup
-0. https://github.com/hyperskill/hs-test-python/wiki/Writing-tests
-0. https://github.com/hyperskill/hs-test-python/wiki/Guidelines-for-writing-tests
-0. https://github.com/hyperskill/hs-test-python/wiki/Outcomes-of-testing
-0. https://github.com/hyperskill/hs-test-python/wiki/Generating-and-checking
+0. **[About](https://github.com/hyperskill/hs-test-python/wiki/About)**
+0. **[Initial setup](https://github.com/hyperskill/hs-test-python/wiki/Initial-setup)**
+0. **[Writing tests](https://github.com/hyperskill/hs-test-python/wiki/Writing-tests)**
+0. **[Guidelines for writing tests](https://github.com/hyperskill/hs-test-python/wiki/Guidelines-for-writing-tests)**
+0. **[Outcomes of testing](https://github.com/hyperskill/hs-test-python/wiki/Outcomes-of-testing)**
+0. **[Generating and checking](https://github.com/hyperskill/hs-test-python/wiki/Generating-and-checking)**
 0. 123
 
 This document is divided into the following sections:
