@@ -17,6 +17,7 @@ This document is divided into the following sections:
 0. https://github.com/hyperskill/hs-test-python/wiki/Initial-setup
 0. https://github.com/hyperskill/hs-test-python/wiki/Writing-tests
 0. https://github.com/hyperskill/hs-test-python/wiki/Guidelines-for-writing-tests
+0. https://github.com/hyperskill/hs-test-python/wiki/Outcomes-of-testing
 0. 123
 
 This document is divided into the following sections:
