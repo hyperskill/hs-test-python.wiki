@@ -12,6 +12,9 @@
     5. [Attach](#Attach)
 4. [Generate method](#Generate-method)
 5. [Check method](#Check-method)
+    1. [Regular check method](#Regular-check-method)
+    2. [Without check method](#Without-check-method)
+    3. [Different check methods](Different-check-methods)
 
 ## About
 
@@ -202,6 +205,8 @@ You can generate these test cases within the generate method. It must return a l
 
 ## Check method
 
+### Regular check method
+
 The check method is used to check the user's solution. This method has 2 parameters - `reply` and `attach`. The first parameter is the output of the student program to the standard output. Below you can see examples of student programs that print data to the standard output.
 
 ```python
@@ -261,4 +266,179 @@ from hstest import WrongAnswer
 
 ... check method
 grids = Grid.parse(out)
+```
+
+### Without check method
+
+Sometimes test cases do not require a complex check method. For example, when the program output should be checked exactly. In this case, this method will always look like this:
+
+```python
+def check(self, reply: str, expected: str):
+    is_correct = reply.strip() == expected.strip()
+    return CheckResult(is_correct, self.feedback)
+```
+
+Therefore, there is a class `SimpleTestCase`. The constructor of this class accepts two arguments - input data and expected output data.
+
+Let's look at an example of tests for a program that should sum up all the numbers that go into the standard input.
+
+```python
+from hstest import *
+
+
+class SumTest(StageTest):
+    def generate(self):
+        return [
+            SimpleTestCase(stdin="2 3", stdout="5", feedback=''),
+            SimpleTestCase(stdin="1 2 3 4", stdout="10", feedback=''),
+            SimpleTestCase(stdin="7", stdout="7", feedback=''),
+            SimpleTestCase(stdin="0\n1 2", stdout="3", feedback='')
+        ]
+
+
+if __name__ == '__main__':
+    SumTest().run_tests()
+```
+
+Here you can see that with the help of the `SimpleTestCase` class you do not have to write the `check` method yourself. One of the user's approaches to this task may look like this:
+
+```python
+print(sum(map(int, input().split())))
+```
+
+And after the checking the student gets: `Wrong answer in test #4` and doesn't understand what is wrong with the solution. In fact, the solution expects all numbers to be in the first line, although the task says about all the numbers to be input, including the other lines. To do this, you can set a special feedback, which will appear next to the `Wrong answer in test #4`, so that the student can understand where the program error is. An updated, more correct example of the tests can be seen below:
+
+```python
+from hstest import *
+
+
+class SumTest(StageTest):
+    def generate(self):
+        return [
+            SimpleTestCase(
+                stdin="2 3", stdout="5", 
+                feedback='The numbers were: 2 3'),
+
+            SimpleTestCase(
+                stdin="1 2 3 4", stdout="10", 
+                feedback='There are 4 numbers in the input'),
+
+            SimpleTestCase(
+                stdin="7", stdout="7", 
+                feedback='Input may contain a single number, isn\'t it?'),
+
+            SimpleTestCase(
+                stdin="0\n1 2", stdout="3", 
+                feedback='Numbers in this test appear in multiple lines')
+        ]
+
+
+if __name__ == '__main__':
+    SumTest().run_tests()
+```
+
+You can mix tests that do not require a check method and regular tests. For normal tests, you also need to override the `check` method. In the example below, the check method is called only in the fifth test, the first four tests are tested as in the example above. Suppose the task says that if there are no numbers in the standard input, you should output an error message containing the word `error`. 
+
+```python
+from hstest import *
+
+
+class SumTest(StageTest):
+    def generate(self):
+        return [
+            SimpleTestCase(
+                stdin="2 3", stdout="5", 
+                feedback='The numbers were: 2 3'),
+
+            SimpleTestCase(
+                stdin="1 2 3 4", stdout="10", 
+                feedback='There are 4 numbers in the input'),
+
+            SimpleTestCase(
+                stdin="7", stdout="7", 
+                feedback='Input may contain a single number, isn\'t it?'),
+
+            SimpleTestCase(
+                stdin="0\n1 2", stdout="3", 
+                feedback='Numbers in this test appear in multiple lines'),
+
+            TestCase()
+        ]
+    
+    def check(self, reply, attach):
+        if 'error' in reply.lower():
+            return CheckResult.correct()
+        return CheckResult.wrong(
+            'If there are no numbers in the standard input ' +
+            'you should print an error message'
+        )
+
+
+if __name__ == '__main__':
+    SumTest().run_tests()
+```
+
+### Different check methods
+
+Testing by check method is launched by default for test cases. But you can redefine this behavior by providing the test case with your own verification method. Thus, some test cases may check the student's solution using one method, while others may check the student's solution using another test method.
+
+To change the standard check method, you need to set the `check_function` argument and pass another method. This can be seen in the example below. Let's imagine that you need to write tests for a program that adds two numbers if the numbers are input, otherwise it will concatenate two lines. In the example below, the first two test cases are tested using the `check_integer_sum` method; the next three test cases are tested using the `check_string_concat` method.
+
+```python
+from hstest import *
+
+
+class SumTest(StageTest):
+    def generate(self):
+        return [
+            TestCase(
+                stdin="12\n34", attach="12\n34",
+                check_function=self.check_integer_sum
+            ),
+            TestCase(
+                stdin="43\n23", attach="43\n23",
+                check_function=self.check_integer_sum
+            ),
+            TestCase(
+                stdin="qw\ner", attach="qw\ner",
+                check_function=self.check_string_concat
+            ),
+            TestCase(
+                stdin="12\new", attach="12\new",
+                check_function=self.check_string_concat
+            ),
+            TestCase(
+                stdin="qw\n12", attach="qw\n12",
+                check_function=self.check_string_concat
+            ),
+        ]
+
+    def check_integer_sum(self, reply: str, attach):
+        first, second = map(int, attach.split())
+
+        try:
+            replied = int(reply.strip())
+        except ValueError:
+            return CheckResult.wrong(
+                "Your program didn't output a number!"
+            )
+        
+        if first + second != replied:
+            return CheckResult.wrong(
+                "You should output a sum of numbers " +
+                    "when both numbers is integers"
+            )
+
+        return CheckResult.correct()
+
+    def check_string_concat(self, reply: str, attach):
+        words = attach.split()
+
+        if reply.strip() != words[0] + words[1]:
+            return CheckResult.wrong(
+                "You should output a concatenation of words " +
+                "when at least one of the words in not integer"
+            )
+
+        return CheckResult.correct()
 ```
