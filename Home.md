@@ -1,5 +1,3 @@
-# hs-test-python - table of contents
-
 Welcome to the `hs-test-python` documentation/tutorial page!
 
 `hs-test-python` is a framework that simplifies testing educational projects for [Hyperskill](https://hyperskill.org).\
