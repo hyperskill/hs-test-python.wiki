@@ -2,13 +2,20 @@
 
 Welcome to the `hs-test-python` documentation/tutorial page!
 
-`hs-test-python` is a framework that simplifies testing educational projects for [Hyperskill](https://hyperskill.org).
+`hs-test-python` is a framework that simplifies testing educational projects for [Hyperskill](https://hyperskill.org).\
 There is an exact same [framework written in Java](https://github.com/hyperskill/hs-test) and called `hs-test`.
 
 It is required to use for Hyperskill projects. The main features are:
 * black box testing
 * multiple types of tests in a simple unified way (without stdin, with stdin, files, Django, Flask, Matplotlib)
 * generating learner-friendly feedback (filtering stack-traces, hints)
+
+This document is divided into the following sections:
+
+0. **[Home](https://github.com/hyperskill/hs-test-python/wiki)**
+0. https://github.com/hyperskill/hs-test-python/wiki/About
+0. https://github.com/hyperskill/hs-test-python/wiki/Initial-setup
+0. 123
 
 This document is divided into the following sections:
 
