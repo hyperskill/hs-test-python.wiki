@@ -1,0 +1,7 @@
+0. **[Home](https://github.com/hyperskill/hs-test-python/wiki)**
+0. **[About](https://github.com/hyperskill/hs-test-python/wiki/About)**
+0. **[Initial setup](https://github.com/hyperskill/hs-test-python/wiki/Initial-setup)**
+0. **[Writing tests](https://github.com/hyperskill/hs-test-python/wiki/Writing-tests)**
+0. **[Guidelines for writing tests](https://github.com/hyperskill/hs-test-python/wiki/Guidelines-for-writing-tests)**
+0. **[Outcomes of testing](https://github.com/hyperskill/hs-test-python/wiki/Outcomes-of-testing)**
+0. **[Generating and checking](https://github.com/hyperskill/hs-test-python/wiki/Generating-and-checking)**
