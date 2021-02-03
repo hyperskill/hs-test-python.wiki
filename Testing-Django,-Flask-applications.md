@@ -69,9 +69,9 @@ class ServerTest(DjangoTest):
     ...
 ```
 
-The `hs-test-python` library will 
-1. Set the environment variable `HYPERSKILL_TEST_DATABASE` to `db.test.sqlite3`
-2. Create a file `db.test.sqlite3`. If it already exists then the library deletes it and creates an empty file.
+The `hs-test-python` library
+1. Sets the environment variable `HYPERSKILL_TEST_DATABASE` to `db.test.sqlite3`
+2. Creates a file `db.test.sqlite3`. If it already exists then the library deletes it and creates an empty file.
 3. Runs `python manage.py migrate` command to set the database with the correct tables.
 
 If you want to use another name of the database, you should set `test_database` field with the name of the database.
