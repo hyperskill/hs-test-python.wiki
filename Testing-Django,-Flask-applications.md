@@ -187,7 +187,7 @@ stage2
 ...
 ```
 
-`generic.py` might look like the following. Notice that before each method there is no `@dynamic_test` decorator.
+`base.py` might look like the following. Notice that before each method there is no `@dynamic_test` decorator.
 
 ```python
 from hstest import DjangoTest
