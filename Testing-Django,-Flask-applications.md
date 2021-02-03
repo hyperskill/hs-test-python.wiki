@@ -109,8 +109,8 @@ class ServerTest(DjangoTest):
         hw = self.get('/')
 
         if hw != 'Hello, World!':
-            return wrong(Django service should return "Hello, World!" '
-                        f'performing "GET /", found "{hw}"')
+            return wrong(f'Django service should return "Hello, World!" '
+                         f'performing "GET /", found "{hw}"')
 
         return correct()
 ```
@@ -143,7 +143,7 @@ class ServerTest(DjangoTest):
         hw = requests.get(self.get_url('/home'))
 
         if hw != 'Home page':
-            return wrong(Django service should return "Home page" '
+            return wrong(f'Django service should return "Home page" '
                          f'performing "GET /home", found "{hw}"')
 
         return correct()
