@@ -131,7 +131,7 @@ class ServerTest(FlaskTest):
         return correct()
 ```
 
-If you want to perform `POST` request, or you want to use `requests` library, you can use `self.get_url(address)` to get host and port and attached address. By default, the attached address is an empty string.
+If you want to perform `POST` request, or you want to use `requests` library, you can use `self.get_url(address)` to get host and port and attached address as a string. By default, the attached address is an empty string.
 
 Example:
 ```python
