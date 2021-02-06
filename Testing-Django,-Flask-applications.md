@@ -70,7 +70,7 @@ if __name__ == '__main__':
         app.run()
 ```
 
-The sample above can be run with or without command line arguments being passed. This way, user's don't need to worry about host and port while testing their program by themselves. Please, include this sample in the initial template for the user in Hyperskill Flask projects.
+The sample above can be run with or without command line arguments being passed. This way, users don't need to worry about host and port while testing their program by themselves. Please, include this sample in the initial template for the user in Hyperskill Flask projects.
 
 ## Use database
 
