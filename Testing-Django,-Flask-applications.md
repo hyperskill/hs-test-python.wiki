@@ -1,6 +1,6 @@
 ## In brief
 
-In `hs-test-python` testing library there is a possibility to test backend applications based on `Flask` and `Django` library. The testing process somewhat similar, so this page covers both frameworks.
+In `hs-test-python` testing library there is a possibility to test backend applications based on `Flask` and `Django` libraries. The testing process somewhat similar, so this page covers both frameworks.
 
 ## Extend class
 
