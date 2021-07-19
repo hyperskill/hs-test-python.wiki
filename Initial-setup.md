@@ -66,6 +66,8 @@ You can install the latest version using command `pip install https://github.com
 ```
 https://github.com/hyperskill/hs-test-python/archive/release.tar.gz
 ```
+This dependency points to the latest commit of the `release` branch so the EduTools plugin will download relevant version of the library every time a user starts a project. Please, use virtual environment rather than install the library right into the interpreter, since the library is updated frequently.
+
 If your project requires the installation of additional libraries (`requests`, `numpy`, etc) you should add them to the `requirements.txt` file.
 
 A typical project with several stages with Python tests looks like this:
