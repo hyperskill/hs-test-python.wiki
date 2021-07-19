@@ -32,9 +32,11 @@ Then, you should create a so-called `Framework Lesson` and give it a name like a
 
 <img src="https://sun9-16.userapi.com/12XBAktQQMZvc7Bh71uLxEq28Fg0FatcjrHjiw/G1AmNf1OkB8.jpg" width="700">
 
-Then, you should create a new `Task` inside this `Framework Lesson` and give it the name `stage1`. The task type should be `Edu`.
+Then, you should create a new `Task` inside this `Framework Lesson` and give it the name `stage1`.
 
 <img src="https://sun9-63.userapi.com/ZyVmESP8QdpaW98by_uBE3Kb4xzoCdofBz3o8w/gFr3DdmR_Z4.jpg" width="700">
+
+The task type should be `Edu`.
 
 <img src="https://sun9-69.userapi.com/VEZQzdvK_EnyeP3XyYi1cg_VbRmA5YPjP7sqcQ/md6VEDPdjHU.jpg" width="400">
 
@@ -53,6 +55,10 @@ To create tests for the second stage, click on `Framework Lesson` named `Tic-Tac
 <img src="https://sun9-30.userapi.com/XeGh9S9XuBr4mt6e54iyhNGaMo3sp9F9AXVH-Q/VpQviejs6G4.jpg" width="600">
 
 You created an initial setup and ready to write tests!
+
+After you finished creating your project, you need to upload it to Stepik. To do this, please click on a project name (the one with 4 squares, not to the one with a book), and click `Course Creator` -> `Upload Hyperskill Lesson to Stepik`.
+
+<img src="https://sun9-25.userapi.com/impg/9EkNwQt9W-p0K-n80YiZxnS38E6QBc2tR3OA-Q/JNkLbDhEkTs.jpg?size=1427x783&quality=96&sign=f405190f72755055f0aaba51896eb4d7&type=album" width="700">
 
 # File templates
 
