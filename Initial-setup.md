@@ -44,21 +44,29 @@ You should end up with the following:
 
 <img src="https://sun9-34.userapi.com/fboVFmsz3zL376hGFk3mk8Id5PfXfuvpHhZiaw/edea0qQr008.jpg" width="400">
 
-Then remove `task.py` remove folder `hstest`. Create `tests.py` file inside this stage. Create a `tictactoe` folder - this folder will contain the user's solution. Create a user file inside a `tictactoe` folder. Notice, that you need to name folder and file appropriately your project theme, don't stick to Tic-Tac-Toe. This is just an example. You should end up with the following configuration:
+Then remove `task.py` remove folder `hstest`. Create `tests.py` file inside this stage. Create a `game.py` file - this file will contain the user's solution. Notice, that you need to name file and file appropriately your project theme, don't stick to `game.py`. This is just an example. You should end up with the following configuration:
 
-<img src="https://sun9-65.userapi.com/55cRMrURuDhdPaOnO1FtsRUvcpCiZGIjBqCV7A/xJGD6e5AoB4.jpg" width="700">
+<img src="https://sun9-38.userapi.com/impg/_chfp28dl06nCkzQ3gtfJebSKWRKeOtpYVsyuQ/q7mPH7_ufbg.jpg?size=1076x822&quality=96&sign=b12043c508ed865b2b68d54b6ab18d15&type=album" width="700">
 
-Paste into `tests.py` initial example from above. Then press `Check` button. You can see that your solution in `tictactoe/game.py` passes tests.
+Paste into `tests.py` initial example from below (in the `File templates` section). Then press `Check` button. You can see that your solution in `game.py` passes tests.
 
 To create tests for the second stage, click on `Framework Lesson` named `Tic-Tac-Toe` and add new `Task`. Name it `stage2`. Your result should look like the following. You may need to add or delete several files, like in `stage1`.
 
-<img src="https://sun9-30.userapi.com/XeGh9S9XuBr4mt6e54iyhNGaMo3sp9F9AXVH-Q/VpQviejs6G4.jpg" width="600">
+<img src="https://sun9-8.userapi.com/impg/yiSOOG3gFrf83ylGNOKbMkGL1YwnhRX7kpSAAw/ofXvK-0Py2k.jpg?size=1085x1036&quality=96&sign=97d09c1f502c88d63d51980e57800b86&type=album" width="600">
+
+If you see `(excluded)` near your files, please right-click on this file and click `Course Creator` -> `Include into Task` to include this file into the project.
+
+<img src="https://sun9-12.userapi.com/impg/WcfkFp-8sdfyPkUym2nZC-TolmpSnH4XLSU0vA/e-tDKpSv8Kw.jpg?size=1675x398&quality=96&sign=ea485189b3c9be53dabece68d1d7d832&type=album" width="600">
+
+Also, if you don't want some files to be seen by a user, you can hide them. It is especially useful when you're including tests into the project, and they are added as visible files by default, so you should hide them as well. In EduTools, hidden files are displayed in gray, and visible files are displayed in black.
+
+<img src="https://sun9-32.userapi.com/impg/wsA3el1bhIR5DmC-pNlToIqNnLMoFybCm0qgNg/IEhskeQOwk8.jpg?size=1727x357&quality=96&sign=3d279f7d1ae28b8647123c0228f09ef5&type=album" width="600">
 
 You created an initial setup and ready to write tests!
 
 After you finished creating your project, you need to upload it to Stepik. To do this, please click on a project name (the one with 4 squares, not to the one with a book), and click `Course Creator` -> `Upload Hyperskill Lesson to Stepik`.
 
-<img src="https://sun9-25.userapi.com/impg/9EkNwQt9W-p0K-n80YiZxnS38E6QBc2tR3OA-Q/JNkLbDhEkTs.jpg?size=1427x783&quality=96&sign=f405190f72755055f0aaba51896eb4d7&type=album" width="700">
+<img src="https://sun9-17.userapi.com/impg/8XZ14xp5KZQlWM4sRLGpkEWcEHEVIlB8gmpv8w/BWXQmli9vy4.jpg?size=1544x1038&quality=96&sign=051c75834d16680513c4e50ac76cb69d&type=album" width="700">
 
 # File templates
 
