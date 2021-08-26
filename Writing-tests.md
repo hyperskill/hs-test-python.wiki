@@ -441,7 +441,7 @@ The tests (see comments for explanations):
 ```python
 from hstest import *
 
-class TestUserProgra(StageTest):
+class TestUserProgram(StageTest):
     @dynamic_test
     def test(self):
         main = TestedProgram()
@@ -635,7 +635,6 @@ class TestUserProgram(StageTest):
         if "input" not in output:
             # You can raise WrongAnswer exception here also,
             # like in the 'check' method 
-            # (will be possible after 3.0 release)
             raise WrongAnswer(
                  "Your program should ask the user " +
                  "to print something (output the word \"input\")")
@@ -662,7 +661,6 @@ class TestUserProgram(StageTest):
             # You can raise TestPassed exception here also
             # like in the 'check' method to indicate
             # that the user's program is correct on this test
-            # (will be possible after 3.0 release)
             raise TestPassed()
 
         return "line1\nline2"
@@ -674,7 +672,7 @@ class TestUserProgram(StageTest):
         # the user's program printed.
 
         if len(reply.strip().split()) != 4:
-            return return CheckResult.wrong(
+            return CheckResult.wrong(
                 "Your program should print exactly 4 lines")
 
         return CheckResult.correct()
