@@ -380,7 +380,7 @@ if __name__ == '__main__':
 
 ### Different check methods
 
-Testing by check method is launched by default for test cases. But you can redefine this behavior by providing the test case with your own verification method. Thus, some test cases may check the student's solution using one method, while others may check the student's solution using another test method.
+Testing by `check` method is launched by default for test cases. But you can redefine this behavior by providing the test case with your own verification method. Thus, some test cases may check the student's solution using one method, while others may check the student's solution using another test method.
 
 To change the standard check method, you need to set the `check_function` argument and pass another method. This can be seen in the example below. Let's imagine that you need to write tests for a program that adds two numbers if the numbers are input, otherwise it will concatenate two lines. In the example below, the first two test cases are tested using the `check_integer_sum` method; the next three test cases are tested using the `check_string_concat` method.
 
