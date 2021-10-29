@@ -14,7 +14,7 @@
 5. [Check method](#Check-method)
     1. [Regular check method](#Regular-check-method)
     2. [Without check method](#Without-check-method)
-    3. [Different check methods](Different-check-methods)
+    3. [Different check methods](#different-check-methods)
 
 ## About
 
