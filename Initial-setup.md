@@ -62,11 +62,28 @@ Also, if you don't want some files to be seen by a user, you can hide them. It i
 
 <img src="https://sun9-32.userapi.com/impg/wsA3el1bhIR5DmC-pNlToIqNnLMoFybCm0qgNg/IEhskeQOwk8.jpg?size=1727x357&quality=96&sign=3d279f7d1ae28b8647123c0228f09ef5&type=album" width="600">
 
+Also, you need to create `requirements.txt` file for dependencies. For this, you need to click on green-gray root icon with project name, then `New` -> `File`. 
+
+<img src="https://sun9-14.userapi.com/impg/WKv3KSNLQtVDi_3wFbT1U_aBsor4MLnFXulM0Q/Uk92MEZWGq8.jpg?size=1558x667&quality=96&sign=5393026931e6caad9526a472462d1c55&type=album" width="600">
+
+In the pop-up window, write `requirements.txt` and press `Enter`.
+
+<img src="https://sun9-80.userapi.com/impg/QWeL9jumSaubuogN8OB6T6YS1T4fPmb2jqiB2Q/UG-tpA_79aQ.jpg?size=929x232&quality=96&sign=8d70fddc4f0d1e065cae47a28d43ae5a&type=album" width="600">
+
+Then paste `hs-test-python` dependency into this file. You should also write all the necessary dependencies required to complete the project. It can be `numpy` or `requests` or other dependencies. Please, don't add additional dependencies only for the testing purposes.
+```
+https://github.com/hyperskill/hs-test-python/archive/release.tar.gz
+```
+
+After that, you should press `Install requirement` button in the IDE.
+
+<img src="https://sun9-61.userapi.com/impg/zhPBBkZxTfY9Oq-hWPgJ1Ioe7OVKw5V8_nZ3sQ/bGh78Plfm8I.jpg?size=2544x761&quality=96&sign=7da8339e33ca788ba3cdc3fd87e2fb81&type=album" width="600">
+
 You created an initial setup and ready to write tests!
 
 After you finished creating your project, you need to upload it to Stepik. To do this, please click on a project name (the one with 4 squares, not to the one with a book), and click `Course Creator` -> `Upload Hyperskill Lesson to Stepik`.
 
-<img src="https://sun9-17.userapi.com/impg/8XZ14xp5KZQlWM4sRLGpkEWcEHEVIlB8gmpv8w/BWXQmli9vy4.jpg?size=1544x1038&quality=96&sign=051c75834d16680513c4e50ac76cb69d&type=album" width="700">
+<img src="https://sun9-7.userapi.com/impg/eNjsDgcGFKMc6aKc-hHu-OmGQM6iOVnID8Zvyw/iYQ9gBTOfZo.jpg?size=1471x855&quality=96&sign=77b316d02c92482251a098460582fde4&type=album" width="700">
 
 # File templates
 
