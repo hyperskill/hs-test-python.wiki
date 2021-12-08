@@ -123,12 +123,12 @@ So, the initial setup for writing tests for a Python project is as follows (let'
 PyCharm_project
     Tic-Tac-Toe
     |   stage1
-    |   |   tictactoe.py
+    |   |   game.py
     |   |   tests.py
     requirements.txt
 ```
 
-The file `tictactoe.py` can contain some initial code for the student. They'll see it the first time they open the project. Usually, this file looks like this for a student when opening a project for the first time:
+The file `game.py` can contain some initial code for the student. They'll see it the first time they open the project. Usually, this file looks like this for a student when opening a project for the first time:
 
 Or like this:
 ```python
@@ -153,4 +153,4 @@ if __name__ == '__main__':
     TicTacToeTest().run_tests()
 ```
 
-As you can see, there's a class here inherited from the `StageTest` class. You need to implement two methods marked with `@dynamic_test`. We will discuss how to do this in the following sections. The tests are started by creating an instance of the class and calling the `run_tests` method. If you run the `tests.py` file, the library will test your `tictactoe.py` file on the written tests.
+As you can see, there's a class here inherited from the `StageTest` class. You need to implement two methods marked with `@dynamic_test`. We will discuss how to do this in the following sections. The tests are started by creating an instance of the class and calling the `run_tests` method. If you run the `tests.py` file, the library will test your `game.py` file on the written tests.
