@@ -12,6 +12,8 @@ After that, make sure you have enabled EduTools' project creating features:
 
 # Every time
 
+## Create project in EduTools
+
 To create a project, you need to click `File -> Learn and Teach -> Create New Hyperskill Course`
 
 <img src="https://sun9-32.userapi.com/JQy19_dkqE-EWSmK8ZY2_OfrkuCTcIcmuQVgdA/VxDh7HUBD2U.jpg" width="400">
@@ -25,6 +27,8 @@ This is how your project should look like for now.
 <img src="https://sun9-53.userapi.com/tmhVvAVL0EHrW7GZiTTb-j3RvPMKFMTlLtECFQ/YRp_uxbBBjk.jpg" width="700">
 
 Next, you need to delete `lesson1` and `test_helper.py`. You should end up with an empty project. Please, don't touch `.yaml` files - they are internal for the EduTools plugin.
+
+## Create stages
 
 Then, you should create a so-called `Framework Lesson` and give it a name like a project name. For this, you need to create a new `Lesson` and choose `Framework lesson` in the dialog.
 
@@ -54,6 +58,8 @@ To create tests for the second stage, click on `Framework Lesson` named `Tic-Tac
 
 <img src="https://sun9-8.userapi.com/impg/yiSOOG3gFrf83ylGNOKbMkGL1YwnhRX7kpSAAw/ofXvK-0Py2k.jpg?size=1085x1036&quality=96&sign=97d09c1f502c88d63d51980e57800b86&type=album" width="600">
 
+## Excluded and hidden files
+
 If you see `(excluded)` near your files, please right-click on this file and click `Course Creator` -> `Include into Task` to include this file into the project.
 
 <img src="https://sun9-12.userapi.com/impg/WcfkFp-8sdfyPkUym2nZC-TolmpSnH4XLSU0vA/e-tDKpSv8Kw.jpg?size=1675x398&quality=96&sign=ea485189b3c9be53dabece68d1d7d832&type=album" width="600">
@@ -61,6 +67,8 @@ If you see `(excluded)` near your files, please right-click on this file and cli
 Also, if you don't want some files to be seen by a user, you can hide them. It is especially useful when you're including tests into the project, and they are added as visible files by default, so you should hide them as well. In EduTools, hidden files are displayed in gray, and visible files are displayed in black.
 
 <img src="https://sun9-32.userapi.com/impg/wsA3el1bhIR5DmC-pNlToIqNnLMoFybCm0qgNg/IEhskeQOwk8.jpg?size=1727x357&quality=96&sign=3d279f7d1ae28b8647123c0228f09ef5&type=album" width="600">
+
+## Install hs-test-python
 
 Also, you need to create `requirements.txt` file for dependencies. For this, you need to click on green-gray root icon with project name, then `New` -> `File`. 
 
@@ -80,6 +88,8 @@ After that, you should press `Install requirement` button in the IDE.
 <img src="https://sun9-61.userapi.com/impg/zhPBBkZxTfY9Oq-hWPgJ1Ioe7OVKw5V8_nZ3sQ/bGh78Plfm8I.jpg?size=2544x761&quality=96&sign=7da8339e33ca788ba3cdc3fd87e2fb81&type=album" width="600">
 
 You created an initial setup and ready to write tests!
+
+## Publish the project
 
 After you finished creating your project, you need to upload it to Stepik. To do this, please click on a project name (the one with 4 squares, not to the one with a book), and click `Course Creator` -> `Upload Hyperskill Lesson to Stepik`.
 
