@@ -8,3 +8,4 @@
 0. **[Testing solutions written in different languages](https://github.com/hyperskill/hs-test-python/wiki/Testing-solutions-written-in-different-languages)**
 0. **[Creating Hyperskill problems based on hs-test-python](https://github.com/hyperskill/hs-test-python/wiki/Creating-Hyperskill-problems)**
 0. **[Testing Django, Flask applications](https://github.com/hyperskill/hs-test-python/wiki/Testing-Django,-Flask-applications)**
+0. **[Testing SQL](https://github.com/hyperskill/hs-test-python/wiki/Testing-SQL)**
