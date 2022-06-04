@@ -2,6 +2,10 @@
 
 `hs-test-python` library allows testing SQL queries. It parses SQL files, sets up a database and executes queries within the database.
 
+## Supported databases
+
+1. SQLite
+
 ## Extend class
 `SQLTest` class contains needed tools to test SQL queries. It can be imported from the `hstest` modules:
 
@@ -69,3 +73,68 @@ create_table = CREATE TABLE contacts (
 
 INSERT INTO contacts VALUES(1, 'first_name', 'last_name', 'email', 'phone'); # doesn't have key
 ```
+
+## Executing queries
+
+`SQLTest` has functions that allow to execute queries in the database.
+
+---
+
+- `execute(query_name)` takes the query name as an argument, finds the query in the dict, then executes it in the database. If the given name doesn't exist in the dict, then the query executed as a plain text.
+
+### Examples
+
+#### Example 1: execute query from the dict
+
+
+```python
+class TestSQLProject(SQLTest):
+    queries = {
+        'create_table': None # None value will be replaced after parsing SQL file.
+    }
+
+    @dynamic_test
+    def test_queries(self):
+        self.execute('create_table')
+        return correct()
+```
+
+```python
+self.execute('create_table')
+```
+
+is the same as:
+
+```python
+self.execute(self.queries['create_table'])
+```
+
+#### Example 2: execute plain text query that selects the table that should be created by the query from the dict
+
+
+```python
+class TestSQLProject(SQLTest):
+    queries = {
+        'create_table': None # None value will be replaced after parsing SQL file.
+    }
+
+    @dynamic_test
+    def test_queries(self):
+        self.execute('create_table')
+
+        result = self.execute("SELECT name FROM sqlite_schema WHERE type='table' ORDER BY name;")
+
+        if 'contacts' not in result.fetchall()[0]:
+            return wrong("Can't find 'contacts' table in the database")
+
+        return correct()
+```
+
+`self.execute("SELECT name FROM sqlite_schema WHERE type='table' ORDER BY name;")` executes the given query as a plain text, since the dict doesn't contain such a key.
+
+---
+
+- `self.execute_and_fetch_all(query_name)` is the same as `self.execute(query_name).fetchall()`
+
+
+
