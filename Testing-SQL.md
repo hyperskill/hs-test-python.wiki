@@ -1,6 +1,6 @@
 ## In brief
 
-`hs-test-python` library allows testing SQL queries. It parses SQL files, sets up a database and executes queries within the database.
+`hs-test-python` library allows testing SQL queries, without programming. It parses SQL files, sets up a database and executes queries within the database.
 
 ## Supported databases
 
