@@ -1,6 +1,6 @@
 ## Introduction
 
-This wiki page will describe the process of testing plots in python using `hs-test-python` library. We will describe only plotting related features of the library. The basics of the testing process can be found in the [Writing tests](https://github.com/hyperskill/hs-test-python/wiki/Writing-tests) section.
+This wiki page will describe the process of testing plots in python using `hs-test-python` library. We will describe only plotting related features of the library. The basics of the testing process can be found in the [writing tests](https://github.com/hyperskill/hs-test-python/wiki/Writing-tests) section.
 
 ## How it works
 The testing library supports the following python data visualization libraries:
@@ -28,12 +28,12 @@ The main class that is used to test plots is `PlottingTest` class. It can be imp
 from hstest import PlottingTest
 ```
 
-You should write your test case inside a class that iherits the `PlottingTest` class.
+You should write your test case inside a class that inherits the `PlottingTest` class.
 
 It has the following methods:
 
 - `all_figures()` - returns the list of all `Drawing` objects created after execution of the tested program. 
-- `new_figures()` - returns the list of `Drawings` that were created before calling this method. 
+- `new_figures()` - returns the list of `Drawing` objects that were created before calling this method. 
 
 ## Supported plot types
 
@@ -43,3 +43,5 @@ For now it supports the following plot types:
 - **barplot** (`matplotlib`, `pandas`, `seaborn`)
 - **horizontal** barplot (the same as barplot)
 - **pieplot** (`matplotlib`, `pandas`)
+
+## Examples
