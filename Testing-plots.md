@@ -34,3 +34,12 @@ It has the following methods:
 
 - `all_figures()` - returns the list of all `Drawing` objects created after execution of the tested program. 
 - `new_figures()` - returns the list of `Drawings` that were created before calling this method. 
+
+## Supported plot types
+
+For now it supports the following plot types:
+
+- **histplot** (`matplotlib`, `pandas`, `seaborn`)
+- **barplot** (`matplotlib`, `pandas`, `seaborn`)
+- **horizontal** barplot (the same as barplot)
+- **pieplot** (`matplotlib`, `pandas`)
