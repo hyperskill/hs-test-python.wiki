@@ -23,3 +23,4 @@ This document is divided into the following sections:
 0. **[Creating Hyperskill problems based on hs-test-python](https://github.com/hyperskill/hs-test-python/wiki/Creating-Hyperskill-problems)**
 0. **[Testing Django, Flask applications](https://github.com/hyperskill/hs-test-python/wiki/Testing-Django,-Flask-applications)**
 0. **[Testing SQL](https://github.com/hyperskill/hs-test-python/wiki/Testing-SQL)**
+0. **[Testing plots](https://github.com/hyperskill/hs-test-python/wiki/Testing-plots)**
