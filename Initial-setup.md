@@ -4,7 +4,7 @@ You are not limited to using the JetBrains Academy plugin when creating tests fo
 
 To create a project with the JetBrains Academy plugin, you need to [download PyCharm Edu](https://www.jetbrains.com/education/download/#section=pycharm-edu). This version already contains the installed version of the JetBrains Academy plugin. If you already have a regular installation of PyCharm installed, you can download the plugin from Marketplace.
 
-<img src="https://sun9-65.userapi.com/08or-feaP613kxGMIoPg5DJ683iQR9tAB9-t7w/iBBmIjnE5p8.jpg" width="700">
+<img src="https://github.com/hyperskill/hs-test-python/assets/15626004/f551f2e1-a703-4c03-83c8-c4d4b01b8012" width="700">
 
 After that, make sure you have enabled JetBrains Academy' project creating features:
 1. Click `Help -> Enable Course Creator Features`
@@ -14,9 +14,9 @@ After that, make sure you have enabled JetBrains Academy' project creating featu
 
 ## Create project in JetBrains Academy
 
-To create a project, you need to click `File -> Learn and Teach -> Create New Hyperskill Course`
+To create a project, you need to click `File -> Learn and Teach -> Create Hyperskill Course`
 
-<img src="https://sun9-32.userapi.com/JQy19_dkqE-EWSmK8ZY2_OfrkuCTcIcmuQVgdA/VxDh7HUBD2U.jpg" width="400">
+<img src="https://github.com/hyperskill/hs-test-python/assets/15626004/2e5045a5-bce0-4ba1-a817-0c8afab47f38" width="500">
 
 Set the title and click `Create`
 
@@ -48,11 +48,18 @@ You should end up with the following:
 
 <img src="https://sun9-34.userapi.com/fboVFmsz3zL376hGFk3mk8Id5PfXfuvpHhZiaw/edea0qQr008.jpg" width="400">
 
-Then remove `task.py` remove folder `hstest`. Create `tests.py` file inside this stage. Create a `game.py` file - this file will contain the user's solution. Notice, that you need to name file and file appropriately your project theme, don't stick to `game.py`. This is just an example. You should end up with the following configuration:
+Then remove `task.py` remove folder `hstest`. Create `test` package and `tests.py` file inside this package (this file will contain the tests for the stage) and also another file `tests.py` file inside this stage (in this file you need call the method `.run_tests()` from the class into the `test/tests.py`). Create a `game.py` file - this file will contain the user's solution. Notice, that you need to name file and file appropriately your project theme, don't stick to `game.py`. This is just an example. You should end up with the following configuration:
 
-<img src="https://sun9-38.userapi.com/impg/_chfp28dl06nCkzQ3gtfJebSKWRKeOtpYVsyuQ/q7mPH7_ufbg.jpg?size=1076x822&quality=96&sign=b12043c508ed865b2b68d54b6ab18d15&type=album" width="700">
+<img src="https://github.com/hyperskill/hs-test-python/assets/15626004/33c1751e-6497-4861-bb4b-29863eabdcb3" width="400">
 
-Paste into `tests.py` initial example from below (in the `File templates` section). Then press `Check` button. You can see that your solution in `game.py` passes tests.
+Paste into `test/tests.py` initial example from below (in the `File templates` section). Then press `Check` button. You can see that your solution in `game.py` passes tests. Also in the file `tests.py` you need to add next code:
+
+```
+from test.tests import TicTacToeTest
+
+if __name__ == '__main__':
+    TicTacToeTest().run_tests()
+```
 
 To create tests for the second stage, click on `Framework Lesson` named `Tic-Tac-Toe` and add new `Task`. Name it `stage2`. Your result should look like the following. You may need to add or delete several files, like in `stage1`.
 
