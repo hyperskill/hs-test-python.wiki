@@ -48,11 +48,11 @@ You should end up with the following:
 
 <img src="https://sun9-34.userapi.com/fboVFmsz3zL376hGFk3mk8Id5PfXfuvpHhZiaw/edea0qQr008.jpg" width="400">
 
-Then remove `task.py` remove folder `hstest`. Create `test` package and `tests.py` file inside this package (this file will contain the tests for the stage) and also another file `tests.py` file inside this stage (in this file you need call the method `.run_tests()` from the class into the `test/tests.py`). Create a `game.py` file - this file will contain the user's solution. Notice, that you need to name file and file appropriately your project theme, don't stick to `game.py`. This is just an example. You should end up with the following configuration:
+Then remove `task.py` and remove folder `hstest`. Create `test` package and `tests.py` file inside this package (this file will contain the tests for the stage) and also another file `tests.py` file inside this stage (in this file you need to call the method `.run_tests()` from the class into the `test/tests.py`). Create a `game.py` file - this file will contain the user's solution. Notice, that you need to name the file and file appropriately your project theme, don't stick to `game.py`. This is just an example. You should end up with the following configuration:
 
 <img src="https://github.com/hyperskill/hs-test-python/assets/15626004/33c1751e-6497-4861-bb4b-29863eabdcb3" width="400">
 
-Paste into `test/tests.py` initial example from below (in the `File templates` section). Then press `Check` button. You can see that your solution in `game.py` passes tests. Also in the file `tests.py` you need to add next code:
+Paste into `test/tests.py` the initial example from below (in the `File templates` section). Then press `Check` button. You can see that your solution in `game.py` passes tests. Also in the file `tests.py` you need to add the next code:
 
 ```
 from test.tests import TicTacToeTest
