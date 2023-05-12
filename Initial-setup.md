@@ -63,7 +63,7 @@ if __name__ == '__main__':
 
 To create tests for the second stage, click on `Framework Lesson` named `Tic-Tac-Toe` and add new `Task`. Name it `stage2`. Your result should look like the following. You may need to add or delete several files, like in `stage1`.
 
-<img src="https://sun9-8.userapi.com/impg/yiSOOG3gFrf83ylGNOKbMkGL1YwnhRX7kpSAAw/ofXvK-0Py2k.jpg?size=1085x1036&quality=96&sign=97d09c1f502c88d63d51980e57800b86&type=album" width="600">
+<img src="https://github.com/hyperskill/hs-test-python/assets/15626004/4fa62eb9-2ffb-4014-8d5e-b596876835e4" width="400">
 
 ## Excluded and hidden files
 
