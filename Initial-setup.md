@@ -1,18 +1,18 @@
 # First time
 
-You are not limited to using the EduTools plugin when creating tests for a project (you can just create a regular PyCharm project), but with the EduTools plugin, it may be more convenient.
+You are not limited to using the JetBrains Academy plugin when creating tests for a project (you can just create a regular PyCharm project), but with the JetBrains Academy plugin, it may be more convenient.
 
-To create a project with the EduTools plugin, you need to [download PyCharm Edu](https://www.jetbrains.com/education/download/#section=pycharm-edu). This version already contains the installed version of the EduTools plugin. If you already have a regular installation of PyCharm installed, you can download the plugin from Marketplace.
+To create a project with the JetBrains Academy plugin, you need to [download PyCharm Edu](https://www.jetbrains.com/education/download/#section=pycharm-edu). This version already contains the installed version of the JetBrains Academy plugin. If you already have a regular installation of PyCharm installed, you can download the plugin from Marketplace.
 
 <img src="https://sun9-65.userapi.com/08or-feaP613kxGMIoPg5DJ683iQR9tAB9-t7w/iBBmIjnE5p8.jpg" width="700">
 
-After that, make sure you have enabled EduTools' project creating features:
+After that, make sure you have enabled JetBrains Academy' project creating features:
 1. Click `Help -> Enable Course Creator Features`
 2. Click `Ctrl + Shift + A -> Experimental features`, check the box next to `edu.course.hyperskill`
 
 # Every time
 
-## Create project in EduTools
+## Create project in JetBrains Academy
 
 To create a project, you need to click `File -> Learn and Teach -> Create New Hyperskill Course`
 
@@ -26,7 +26,7 @@ This is how your project should look like for now.
 
 <img src="https://sun9-53.userapi.com/tmhVvAVL0EHrW7GZiTTb-j3RvPMKFMTlLtECFQ/YRp_uxbBBjk.jpg" width="700">
 
-Next, you need to delete `lesson1` and `test_helper.py`. You should end up with an empty project. Please, don't touch `.yaml` files - they are internal for the EduTools plugin.
+Next, you need to delete `lesson1` and `test_helper.py`. You should end up with an empty project. Please, don't touch `.yaml` files - they are internal for the JetBrains Academy plugin.
 
 ## Create stages
 
@@ -64,7 +64,7 @@ If you see `(excluded)` near your files, please right-click on this file and cli
 
 <img src="https://sun9-12.userapi.com/impg/WcfkFp-8sdfyPkUym2nZC-TolmpSnH4XLSU0vA/e-tDKpSv8Kw.jpg?size=1675x398&quality=96&sign=ea485189b3c9be53dabece68d1d7d832&type=album" width="600">
 
-Also, if you don't want some files to be seen by a user, you can hide them. It is especially useful when you're including tests into the project, and they are added as visible files by default, so you should hide them as well. In EduTools, hidden files are displayed in gray, and visible files are displayed in black.
+Also, if you don't want some files to be seen by a user, you can hide them. It is especially useful when you're including tests into the project, and they are added as visible files by default, so you should hide them as well. In JetBrains Academy, hidden files are displayed in gray, and visible files are displayed in black.
 
 <img src="https://sun9-32.userapi.com/impg/wsA3el1bhIR5DmC-pNlToIqNnLMoFybCm0qgNg/IEhskeQOwk8.jpg?size=1727x357&quality=96&sign=3d279f7d1ae28b8647123c0228f09ef5&type=album" width="600">
 
@@ -103,7 +103,7 @@ You can install the latest version using command `pip install https://github.com
 ```
 https://github.com/hyperskill/hs-test-python/archive/release.tar.gz
 ```
-This dependency points to the latest commit of the `release` branch so the EduTools plugin will download relevant version of the library every time a user starts a project. Please, use virtual environment rather than install the library right into the interpreter, since the library is updated frequently.
+This dependency points to the latest commit of the `release` branch so the JetBrains Academy plugin will download relevant version of the library every time a user starts a project. Please, use virtual environment rather than install the library right into the interpreter, since the library is updated frequently.
 
 If your project requires the installation of additional libraries (`requests`, `numpy`, etc) you should add them to the `requirements.txt` file.
 
