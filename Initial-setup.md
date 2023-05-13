@@ -123,13 +123,19 @@ PyCharm_project_folder
     Project_name
     |   stage1
     |   |   --user files--
+    |   |   test
+    |   |   |  tests.py 
     |   |   tests.py
     |   stage2
     |   |   --user files--
+    |   |   test
+    |   |   |  tests.py 
     |   |   tests.py
     |   ...
     |   stageN
     |   |   --user files--
+    |   |   test
+    |   |   |  tests.py 
     |   |   tests.py
     requirements.txt
 ```
@@ -143,6 +149,8 @@ PyCharm_project
     Tic-Tac-Toe
     |   stage1
     |   |   game.py
+    |   |   test
+    |   |   |   tests.py 
     |   |   tests.py
     requirements.txt
 ```
