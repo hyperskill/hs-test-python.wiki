@@ -2,7 +2,7 @@
 
 You are not limited to using the JetBrains Academy plugin when creating tests for a project (you can just create a regular PyCharm project), but with the JetBrains Academy plugin, it may be more convenient.
 
-To create a project with the JetBrains Academy plugin, you need to [download PyCharm Edu](https://www.jetbrains.com/education/download/#section=pycharm-edu). This version already contains the installed version of the JetBrains Academy plugin. If you already have a regular installation of PyCharm installed, you can download the plugin from Marketplace.
+To create a project with the JetBrains Academy plugin, you need to [download PyCharm](https://www.jetbrains.com/education/download/#section=pycharm-edu). This version already contains the installed version of the JetBrains Academy plugin. If you already have a regular installation of PyCharm installed, you can download the plugin from Marketplace.
 
 <img src="https://github.com/hyperskill/hs-test-python/assets/15626004/f551f2e1-a703-4c03-83c8-c4d4b01b8012" width="700">
 
