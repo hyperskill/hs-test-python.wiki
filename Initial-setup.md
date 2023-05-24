@@ -98,9 +98,9 @@ You created an initial setup and ready to write tests!
 
 ## Publish the project
 
-This is an optional step. Instead of publishing on Stepik, you can send the archive with the project to the Hyperskill team directly.
+This is an optional step. Instead of publishing on Cogniterra, you can send the archive with the project to the Hyperskill team directly.
 
-After you finished creating your project, you need to upload it to Stepik. To do this, please click on a project name (the one with 4 squares, not to the one with a book), and click `Course Creator` -> `Upload Hyperskill Lesson to Stepik`.
+After you finished creating your project, you need to upload it to Cogniterra. To do this, please click on a project name (the one with 4 squares, not to the one with a book), and click `Course Creator` -> `Upload Hyperskill Lesson to Cogniterra`.
 
 <img src="https://sun9-7.userapi.com/impg/eNjsDgcGFKMc6aKc-hHu-OmGQM6iOVnID8Zvyw/iYQ9gBTOfZo.jpg?size=1471x855&quality=96&sign=77b316d02c92482251a098460582fde4&type=album" width="700">
 
